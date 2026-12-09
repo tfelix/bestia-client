@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> # ⚠️ This repository is archived
+>
+> The Bestia client now lives in the **[bestia-behemoth monorepo](https://github.com/tfelix/bestia-behemoth)**
+> (folder `bestia-client/`), together with the servers.
+>
+> Please open issues and pull requests there. This repository gets no more updates.
+
 <p align="center">
   <img width="50%" src="img/logo.png">
 </p>
